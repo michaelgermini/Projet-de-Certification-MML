@@ -1,0 +1,14 @@
+# Dépendances optionnelles pour le Projet de Certification MML
+# 
+# Installation:
+#   pip install -r requirements.txt
+#
+# Note: Les scripts fonctionnent avec la bibliothèque standard Python uniquement.
+# Ces dépendances sont optionnelles et améliorent l'expérience de développement.
+
+# Framework de tests (optionnel, unittest est inclus dans Python)
+pytest>=7.0.0
+
+# Pour une meilleure expérience de test
+pytest-cov>=4.0.0  # Couverture de code
+
